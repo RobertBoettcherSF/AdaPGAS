@@ -1,4 +1,4 @@
---  File: PGAS.ads
+--  File: pgas.ads
 --  Description: Specification of PGAS, demonstrating basic Ada package structure.
 --  This file defines the public interface including types, constants, and subprograms.
 

@@ -1,6 +1,6 @@
---  File: PGAS.adb
+--  File: pgas.adb
 --  Description: Implementation of PGAS subprograms and package body.
---  This file provides the actual code for procedures and functions declared in PGAS.ads.
+--  This file provides the actual code for procedures and functions declared in pgas.ads.
 
 package body PGAS is
 
